@@ -1,25 +1,14 @@
-<!-- reXa README.md -->
+# reXa
 
-<p align="center">
-  <img src="https://srees-rex.vercel.app/favicon.svg" alt="reXa logo" width="100" />
-</p>
+Most people collect reward points and coupons they never use. reXa lets you swap them for something you want, sell them, or turn them into reX points to spend on other rewards.
 
-<h1 align="center">reXa</h1>
+Live: [rexa.sreecharandesu.in](https://rexa.sreecharandesu.in) · API: [rex-api-two.vercel.app](https://rex-api-two.vercel.app)
 
-<p align="center">
-  <strong>Reward Infrastructure Platform</strong><br/>
-  <em>Use what matters. Exchange what doesn't.</em>
-</p>
+| Repo | What's in it |
+|---|---|
+| [rexa-web](https://github.com/rexa-org/rexa-web) | The live app: React client and Express API for listings, points, redemption, requests and transaction history |
+| [reXa](https://github.com/rexa-org/reXa) | Earlier version of the same platform, with OCR-based reward creation |
 
-<div align="center">
+**Stack:** TypeScript, React + Vite, Tailwind, Express, MongoDB (Mongoose), JWT, Zod, Docker.
 
-At **reXa**, we solve the common problem among many people that is less cared — typically meaning you daily get some sort of rewards, but how many of them are you guys using really — be honest.
-
-We found a **common pattern** : The rewards that I get may not be useful for me, but useful for you — so I can either exchange with what you have that is useful to me, or I can sell it, with which you can get more profit than without using that particular reward.
-
-We are currently developing: **Android version**
-
-**Web version** — an initial version where you manually enter the reward details, exchange them for some sort of **reX points**, with which you can buy other rewards.
-
-</div>
-
+**Status:** Web app live. Android app paused.
